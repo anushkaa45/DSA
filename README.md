@@ -189,3 +189,15 @@ This repository contains my Java solutions to LeetCode problems, organized topic
 </div>
 
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anushkaa45/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anushkaa45/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+<!---LeetCode Topics End-->
