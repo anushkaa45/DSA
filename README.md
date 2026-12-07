@@ -195,9 +195,15 @@ This repository contains my Java solutions to LeetCode problems, organized topic
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/anushkaa45/DSA/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anushkaa45/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/anushkaa45/DSA/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anushkaa45/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/anushkaa45/DSA/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
