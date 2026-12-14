@@ -215,4 +215,16 @@ This repository contains my Java solutions to LeetCode problems, organized topic
 | ------- |
 | [0015-3sum](https://github.com/anushkaa45/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/anushkaa45/DSA/tree/master/0018-4sum) |
+## Hash Table
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/anushkaa45/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/anushkaa45/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/anushkaa45/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
