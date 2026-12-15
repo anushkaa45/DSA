@@ -199,6 +199,7 @@ This repository contains my Java solutions to LeetCode problems, organized topic
 | [0015-3sum](https://github.com/anushkaa45/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/anushkaa45/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anushkaa45/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/anushkaa45/DSA/tree/master/0209-minimum-size-subarray-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -227,4 +228,13 @@ This repository contains my Java solutions to LeetCode problems, organized topic
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anushkaa45/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/anushkaa45/DSA/tree/master/0209-minimum-size-subarray-sum) |
+## Binary Search
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/anushkaa45/DSA/tree/master/0209-minimum-size-subarray-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/anushkaa45/DSA/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
