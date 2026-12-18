@@ -200,6 +200,7 @@ This repository contains my Java solutions to LeetCode problems, organized topic
 | [0018-4sum](https://github.com/anushkaa45/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anushkaa45/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaa45/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/anushkaa45/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/anushkaa45/DSA/tree/master/0713-subarray-product-less-than-k) |
 ## Two Pointers
 |  |
@@ -230,6 +231,7 @@ This repository contains my Java solutions to LeetCode problems, organized topic
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anushkaa45/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/anushkaa45/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/anushkaa45/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/anushkaa45/DSA/tree/master/0713-subarray-product-less-than-k) |
 ## Binary Search
 |  |
