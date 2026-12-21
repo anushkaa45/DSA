@@ -4,10 +4,10 @@
 
 <br/>
 
-<a href="https://leetcode.com/u/harshal-269/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" /></a>
-<a href="https://github.com/harshal-269"><img src="https://img.shields.io/badge/GitHub-harshal--269-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://leetcode.com/u/Anushka_khade11/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" /></a>
+<a href="https://github.com/anushkaa45"><img src="https://img.shields.io/badge/GitHub-anushkaa45-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/github/last-commit/harshal-269/DSA?style=for-the-badge&color=FFA116&labelColor=171717" alt="Last commit" />
+<img src="https://img.shields.io/github/last-commit/anushkaa45/DSA?style=for-the-badge&color=FFA116&labelColor=171717" alt="Last commit" />
 
 <br/><br/>
 
@@ -32,7 +32,7 @@ Every problem has its own folder with the **problem statement** and my **solutio
 ## 🔥 LeetCode Activity
 
 <div align="center">
-<a href="https://leetcode.com/u/harshal-269/">
+<a href="https://leetcode.com/u/Anushka_khade11/">
   <img src="./assets/leetcode-stats.svg" alt="LeetCode streak and submission calendar" width="100%" />
 </a>
 <sub>🔄 Updates automatically every day</sub>
@@ -101,11 +101,10 @@ DSA/
 
 <br/><br/>
 
-**Harshal Darandale** · ⭐ *If this repo helps you, drop a star!*
+**Anushka** · ⭐ *If this repo helps you, drop a star!*
 
 <br/>
 
 <img src="./assets/footer.svg" alt="Consistency over intensity" width="100%" />
 
 </div>
-
